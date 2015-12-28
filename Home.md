@@ -296,9 +296,3 @@ So, let's say you have the following redirect rule:
 If you provided that URI with a query string (`phones.php?filter=Samsung`, for example), and enabled the option, your resulting URI would be `phones?filter=Samsung`.
 
 If, however, the option was disabled, you'd simply be redirected to `phones` (which, in this case, would defeat the purpose of making filters for that content type).
-
-- - -
-
-# License
-
-This project is no longer licenced, and may be modified and re-distributed at will, with no attribution required.
